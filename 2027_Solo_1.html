@@ -10,7 +10,7 @@
 
 body
 {
-    background-color: blue;
+    background-color: black;
     color: white;
     font-family: "Times New Roman";
     text-align: center;
@@ -19,7 +19,7 @@ body
 
 button
 {
-    background-color: green;
+    background-color: grey;
     color: white;
     font-size: 80px;
     padding: 50px 160px;
@@ -39,7 +39,7 @@ button
 <h2>GPIO2 Status</h2>
 
 <p>
-<button onclick="sendOn()">LAMP ARSE</button>
+<button onclick="sendOn()">LAMP ON</button>
 </p>
 
 <p>
@@ -47,11 +47,8 @@ button
 </p>
 
 <p>
-<button onclick="sendOff()">LAMP OFF</button>
+<button onclick="NumberOne()">ONE</button>
 </p>
-    
-    
-    
     
     
 <p id="status">Ready</p>
@@ -70,6 +67,14 @@ function sendOff()
     fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=off");
     document.getElementById("status").innerHTML = "LAMP OFF command sent";
 }
+
+
+function NumberOne()
+{
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=one");
+    document.getElementById("status").innerHTML = "LAMP ON command sent";
+}
+
 
 </script>
 
