@@ -40,12 +40,9 @@ button
     to   { background-color: green; }
 }
 
-@media (hover: none) and (pointer: coarse)
+button.phone-flash
 {
-    button.phone-flash
-    {
-        animation: phoneTapFlash 500ms ease-out;
-    }
+    animation: phoneTapFlash 500ms ease-out;
 }
 
 .button-grid
@@ -135,18 +132,18 @@ function NumberThree()
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }
 
-if (window.matchMedia("(hover: none) and (pointer: coarse)").matches)
+document.querySelectorAll("button").forEach(function(button)
 {
-    document.querySelectorAll("button").forEach(function(button)
+    button.addEventListener("pointerdown", function(event)
     {
-        button.addEventListener("pointerdown", function()
+        if (event.pointerType === "touch")
         {
             button.classList.remove("phone-flash");
             void button.offsetWidth;
             button.classList.add("phone-flash");
-        });
+        }
     });
-}
+});
 
 </script>
 
