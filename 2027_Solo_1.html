@@ -70,11 +70,11 @@ button.phone-flash
 <div class="button-grid">
 
 <p>
-<button onclick="sendOn()">(1). ON</button>
+<button onclick="OneOn()">(1). ON</button>
 </p>
 
 <p>
-<button onclick="sendOff()">(1). OFF</button>
+<button onclick="OneOff()">(1). OFF</button>
 </p>
 
 <p>
@@ -115,15 +115,15 @@ button.phone-flash
 
 <script>
 
-function sendOn()
+function OneOn()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=on");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=OneOn");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }
 
-function sendOff()
+function OneOff()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=off");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=OneOff");
     document.getElementById("status").innerHTML = "LAMP OFF command sent";
 }
 
