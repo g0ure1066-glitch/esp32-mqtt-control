@@ -78,35 +78,35 @@ button.phone-flash
 </p>
 
 <p>
-<button onclick="NumberThree()">(2). ON</button>
+<button onclick="TwoOn()">(2). ON</button>
 </p>
     
 <p>
-<button onclick="NumberFour()">(2). OFF</button>
+<button onclick="TwoOff()">(2). OFF</button>
 </p>   
 
 <p>
-<button onclick="NumberFive()">(3). ON</button>
+<button onclick="ThreeOn()">(3). ON</button>
 </p>
     
 <p>
-<button onclick="NumberSix()">(3). OFF</button>
+<button onclick="ThreeOff()">(3). OFF</button>
 </p>      
     
 <p>
-<button onclick="NumberSeven()">(4). ON</button>
+<button onclick="FourOn()">(4). ON</button>
 </p>
     
 <p>
-<button onclick="NumberEight()">(4). OFF</button>
+<button onclick="FourOff()">(4). OFF</button>
 </p>       
     
 <p>
-<button onclick="NumberNine()">(5). ON</button>
+<button onclick="FiveOn()">(5). ON</button>
 </p>
     
 <p>
-<button onclick="NumberZero()">(5). OFF</button>
+<button onclick="FiveOff()">(5). OFF</button>
 </p>
 
 </div>
@@ -127,57 +127,57 @@ function OneOff()
     document.getElementById("status").innerHTML = "LAMP OFF command sent";
 }
 
-function NumberThree()
+function TwoOn()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=three");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=TwoOn");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }
 
-function NumberFour()
+function TwoOff()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=four");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=TwoOff");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
     
     
- function NumberFive()
+ function ThreeOn()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=five");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=ThreeOn");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }       
 
 
-function NumberSix()
+function ThreeOff()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=six");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=ThreeOff");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
 
 
-function NumberSeven()
+function FourOn()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=seven");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=FourOn");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
 
 
-function NumberEight()
+function FourOff()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=eight");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=Fouroff");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
 
 
-function NumberNine()
+function FiveOn()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=nine");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=FiveOn");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
 
 
-function NumberZero()
+function FiveOff()
 {
-    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=zero");
+    fetch("https://2027-solo-1.g0ure1066.workers.dev/?cmd=FiveOff");
     document.getElementById("status").innerHTML = "LAMP ON command sent";
 }    
     
